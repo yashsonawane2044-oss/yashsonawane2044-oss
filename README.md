@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f172a,50:312e81,100:0891b2&text=YASH%20SOPAN%20SONAWANE&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Machine%20Learning%20%7C%20Data%20Engineering&descAlignY=60&animation=fadeIn" width="100%" alt="Yash Sopan Sonawane profile banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f172a,50:312e81,100:0891b2&text=YASH%20SOPAN%20SONAWANE&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Machine%20Learning%20%7C%20Data%20Science&descAlignY=60&animation=fadeIn" width="100%" alt="Yash Sopan Sonawane profile banner"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=Aspiring+AI+Engineer;Machine+Learning+Enthusiast;Data+Science+Explorer;Data+Engineering+Enthusiast;Building+Intelligent+Solutions" alt="Animated typing introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=Aspiring+AI+Engineer;Machine+Learning+Enthusiast;Data+Science+Explorer;Building+Intelligent+Solutions" alt="Animated typing introduction"/>
 </a>
 
 
