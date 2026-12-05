@@ -86,15 +86,61 @@
 
 ---
 
-## ⭐ Featured Projects
+## 🚀 Explore My Work
 
-Explore my repositories and pinned projects:
+<p align="center">
+  
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <h3>🤖 AI & Machine Learning</h3>
+      <p>Exploring intelligent systems, ML models, and AI-powered solutions.</p>
+      <a href="https://github.com/yashsonawane2044-oss?tab=repositories">
+        <img src="https://img.shields.io/badge/View%20Projects-6C63FF?style=for-the-badge&logo=github&logoColor=white" alt="AI and ML projects"/>
+      </a>
+    </td>
+    <td align="center" width="33%">
+      <h3>📊 Data Science</h3>
+      <p>Working with data analysis, visualization, and extracting insights.</p>
+      <a href="https://github.com/yashsonawane2044-oss?tab=repositories">
+        <img src="https://img.shields.io/badge/View%20Projects-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Data Science projects"/>
+      </a>
+    </td>
+    <td align="center" width="33%">
+      <h3>💻 Python & Development</h3>
+      <p>Building applications, automation, and practical coding projects.</p>
+      <a href="https://github.com/yashsonawane2044-oss?tab=repositories">
+        <img src="https://img.shields.io/badge/View%20Projects-238636?style=for-the-badge&logo=github&logoColor=white" alt="Development projects"/>
+      </a>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  
+</p>
+
+
+## 🏆 GitHub Achievements
 
 <div align="center">
-  <a href="https://github.com/yashsonawane2044-oss?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories"/>
-  </a>
+
+<a href="https://github.com/yashsonawane2044-oss">
+  <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub profile"/>
+</a>
+
+<a href="https://github.com/yashsonawane2044-oss?tab=repositories">
+  <img src="https://img.shields.io/badge/Projects-View%20Repositories-0891b2?style=for-the-badge&logo=github&logoColor=white" alt="View repositories"/>
+</a>
+
+<a href="https://github.com/yashsonawane2044-oss?tab=contributions">
+  <img src="https://img.shields.io/badge/Contributions-View%20Activity-6c63ff?style=for-the-badge&logo=github&logoColor=white" alt="View contributions"/>
+</a>
+
 </div>
+
 
 <!--
 To show project preview cards, replace the example repository names below with
@@ -112,13 +158,7 @@ real repository names you own, then uncomment the image tags.
 
 ---
 
-## 🏆 GitHub Trophies
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=yashsonawane2044-oss&theme=tokyonight&no-frame=true&margin-w=8&row=1" width="100%" alt="GitHub profile trophies"/>
-</div>
-
----
 
 <div align="center">
 
