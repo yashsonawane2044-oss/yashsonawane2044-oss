@@ -52,26 +52,26 @@
 
 ---
 
+
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
 <a href="https://github.com/yashsonawane2044-oss">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=yashsonawane2044-oss&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=yashsonawane2044-oss&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
 </a>
+
 <a href="https://github.com/yashsonawane2044-oss">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashsonawane2044-oss&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=yashsonawane2044-oss&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
 </a>
 
-<br/>
+<br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=yashsonawane2044-oss&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub contribution streak"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yashsonawane2044-oss&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution activity graph"/>
+<img src="https://streak-stats.demolab.com?user=yashsonawane2044-oss&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Contribution Streak"/>
 
 </div>
+
 
 ---
 
